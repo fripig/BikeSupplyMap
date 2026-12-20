@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-11-29T19:14:01.799Z",
+  "generatedAt": "2026-12-20T19:10:21.315Z",
   "counts": {
-    "stations": 3414,
-    "riversideStations": 353,
+    "stations": 3430,
+    "riversideStations": 352,
     "shops": {
-      "convenience": 3793,
-      "supermarket": 776,
-      "hypermarket": 47,
-      "grocery": 445,
+      "convenience": 3794,
+      "supermarket": 775,
+      "hypermarket": 46,
+      "grocery": 447,
       "vending": 192
     },
-    "cyclingPaths": 1381,
-    "cyclingPoints": 4015,
+    "cyclingPaths": 1422,
+    "cyclingPoints": 4028,
     "bridgeRoutes": 19,
     "routeVending": 74,
     "shelters": {
-      "bridge": 174,
-      "shelter": 175
+      "bridge": 173,
+      "shelter": 204
     },
-    "toilets": 346,
+    "toilets": 354,
     "showers": 15
   }
 }
