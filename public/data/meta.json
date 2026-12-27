@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T19:10:21.315Z",
+  "generatedAt": "2026-12-27T19:03:44.192Z",
   "counts": {
-    "stations": 3430,
-    "riversideStations": 352,
+    "stations": 3436,
+    "riversideStations": 354,
     "shops": {
-      "convenience": 3794,
-      "supermarket": 775,
+      "convenience": 3797,
+      "supermarket": 776,
       "hypermarket": 46,
-      "grocery": 447,
+      "grocery": 449,
       "vending": 192
     },
     "cyclingPaths": 1422,

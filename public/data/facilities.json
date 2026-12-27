@@ -96,7 +96,7 @@
 {"name":null,"wheelchair":null,"changing_table":null,"unisex":null,"fee":"no","lat":25.05577,"lng":121.50767},
 {"name":null,"wheelchair":null,"changing_table":null,"unisex":null,"fee":null,"lat":24.98197,"lng":121.52246},
 {"name":null,"wheelchair":"yes","changing_table":null,"unisex":null,"fee":"no","lat":25.16699,"lng":121.44663},
-{"name":null,"wheelchair":"yes","changing_table":"no","unisex":"yes","fee":null,"lat":25.17128,"lng":121.43736},
+{"name":null,"wheelchair":"yes","changing_table":"no","unisex":"yes","fee":"no","lat":25.17128,"lng":121.43736},
 {"name":"屎礐渡頭","wheelchair":null,"changing_table":null,"unisex":null,"fee":null,"lat":25.16948,"lng":121.4407},
 {"name":null,"wheelchair":null,"changing_table":null,"unisex":null,"fee":null,"lat":25.17487,"lng":121.43278},
 {"name":null,"wheelchair":null,"changing_table":null,"unisex":null,"fee":null,"lat":25.01086,"lng":121.52969},
